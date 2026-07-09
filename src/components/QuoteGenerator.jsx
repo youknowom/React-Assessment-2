@@ -10,13 +10,13 @@ function QuoteGenerator() {
   };
 
   return (
-    <div className="flex justify-center items-center h-screen">
-      <div className="w-80 rounded-2xl bg-gray-800 p-6 shadow-2xl text-white text-center">
+    <div className="flex flex-col items-center justify-center gap-6">
+      <div className="w-100 rounded-2xl bg-gray-800 p-6 shadow-2xl text-white text-center">
         <h3 className="font-semibold text-xl mb-4">{Quotes[index]}</h3>
 
         <button
           onClick={randomQuote}
-          className="bg-amber-400 text-black px-4 py-2 rounded-lg hover:bg-amber-500"
+          className="bg-amber-400 text-black px-4 py-2 rounded-lg hover:bg-amber-500 cursor-pointer"
         >
           Next
         </button>

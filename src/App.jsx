@@ -12,35 +12,35 @@ function App() {
     <div className="min-h-screen bg-white">
       <div className="flex h-20 items-center justify-center gap-6">
         <button
-          className="flex h-12 w-55 items-center justify-center rounded-2xl bg-amber-500 px-6 text-white shadow-lg cursor-pointer"
+          className="flex h-10 w-50 items-center justify-center rounded-2xl bg-blue-500 px-6 text-white shadow-lg cursor-pointer"
           onClick={() => setActiveComponent("counter")}
         >
           Counter App
         </button>
 
         <button
-          className="flex h-12 w-55 items-center justify-center rounded-2xl bg-amber-500 px-6 text-white shadow-lg cursor-pointer"
+          className="flex h-12 w-55 items-center justify-center rounded-2xl bg-blue-500 px-6 text-white shadow-lg cursor-pointer"
           onClick={() => setActiveComponent("user")}
         >
           User Data Fetching
         </button>
 
         <button
-          className="flex h-12 w-55 items-center justify-center rounded-2xl bg-amber-500 px-6 text-white shadow-lg cursor-pointer"
+          className="flex h-12 w-55 items-center justify-center rounded-2xl bg-blue-500 px-6 text-white shadow-lg cursor-pointer"
           onClick={() => setActiveComponent("hook")}
         >
           Custom Hook
         </button>
 
         <button
-          className="flex h-12 w-55 items-center justify-center rounded-2xl bg-amber-500 px-6 text-white shadow-lg cursor-pointer"
+          className="flex h-12 w-55 items-center justify-center rounded-2xl bg-blue-500 px-6 text-white shadow-lg cursor-pointer"
           onClick={() => setActiveComponent("student")}
         >
           Student Card
         </button>
 
         <button
-          className="flex h-12 w-55 items-center justify-center rounded-2xl bg-amber-500 px-6 text-white shadow-lg cursor-pointer"
+          className="flex h-12 w-55 items-center justify-center rounded-2xl bg-blue-500 px-6 text-white shadow-lg cursor-pointer"
           onClick={() => setActiveComponent("QuoteGenerator")}
         >
           Quote Generator

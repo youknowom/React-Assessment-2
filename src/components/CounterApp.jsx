@@ -18,7 +18,7 @@ function CounterApp() {
   };
 
   return (
-    <div className="flex  flex-col items-center justify-center gap-6">
+    <div className="flex flex-col items-center justify-center gap-6">
       <h1 className="text-3xl font-bold">Counter App</h1>
 
       <h2 className="text-5xl font-semibold">{count}</h2>
